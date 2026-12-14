@@ -1,0 +1,36 @@
+.pass-page {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+#route-list {
+    color: #dc2626;
+}
+
+.route-heading {
+    color: #1d4ed8;
+}
+
+.fare-card {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid #94a3b8;
+    margin-bottom: 14px;
+}
+
+.pass-nav {
+    display: flex;
+    gap: 16px;
+}
+
+.roll-input:focus {
+    outline: 2px solid #2563eb;
+    border-color: #2563eb;
+}
+
+@media (max-width: 600px) {
+    .fare-card {
+        width: 50%;
+    }
+}

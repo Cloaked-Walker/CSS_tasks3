@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black ;
+    color: white;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header, footer {
+    background-color: darkslategrey;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    padding: 25px;
+}
+
+h3 {
+    color: #85f7ff;
+    margin-bottom: 5px;
+}
+
+main p {
+    color: #facc15;
+    margin: 5px 0;
+}
+
+a {
+    color: cyan;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orangered;
+}
+
+footer {
+    margin-top: 30px;
+}

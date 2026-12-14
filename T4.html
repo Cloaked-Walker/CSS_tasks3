@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="T4.css">
+</head>
+<body>
+    <section class="form-container">
+        <h1>Library Registration</h1>
+
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" autocomplete="name" title="Enter full name" minlength="2" maxlength="100" name="name" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" autocomplete="email" title="Enter email" placeholder="name@example.com" name="email" id="email" required>
+
+            <label for="date-of-birth">Date of Birth:</label>
+            <input type="date" title="Enter date of Birth" required name="date-of-birth" id="date-of-birth">
+
+            <label for="course">Course:</label>
+            <select title="Select course" name="courses" id="course">
+                <option value="bca">BCA</option>
+                <option value="bba">BBA</option>
+                <option value="bcom">BCom</option>
+            </select>
+
+            <label>Notes:</label>
+            <textarea title="Enter your notes" placeholder="Maximum 150 characters" maxlength="150" rows="5" cols="20"></textarea>
+
+            <input type="submit" title="Submit form" id="submit">
+            <input type="reset" title="Reset form" id="reset">
+        </form>
+    </section>
+</body>
+</html>

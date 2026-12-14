@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.form-container {
+    width: 400px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: rgb(157, 255, 255);
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select, textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px #60a5fa;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: darkblue;
+    color: white;
+}
+
+input[type="reset"] {
+    background-color: darkred;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}

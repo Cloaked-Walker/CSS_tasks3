@@ -1,0 +1,12 @@
+.stall-card {
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #f8fafc;
+}
+
+.stall-card:hover {
+    border-color: #2563eb;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
